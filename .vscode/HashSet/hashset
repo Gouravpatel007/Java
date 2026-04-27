@@ -1,0 +1,14 @@
+// In the hashset when we perform the operation take o(1)
+
+// Insert/Add - O(1)
+// search/Contains - O(1)
+// Delete/Remove - O(1)
+
+
+import java.util.*;
+
+public class hashset {
+    public static void main(String[] args) {
+        
+    }
+}
